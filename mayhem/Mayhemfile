@@ -1,0 +1,9 @@
+# Ported from the pre-two-branch integration (archive/original-master:
+# mayhem/roundtrip.mayhemfile). Same target name and harness (roundtrip).
+project: savantenvs/json5-rs
+target: roundtrip
+
+cmds:
+  # libFuzzer binary; Mayhem feeds inputs on stdin (no @@ = stdin input).
+  - cmd: /mayhem/roundtrip
+    libfuzzer: true
